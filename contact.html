@@ -6,14 +6,19 @@
       <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Contacts for Anis!!</h1>
+    <h1>Contacts for <strong>Anis!!</strong></h1>
 
-    <form id="contactForm" action="contact.html" method="">
+    <form id="contact" method="POST" action="https://webhook.site/edcb7c66-345a-4e75-8915-c5576743e1ee">
         <p>
-            <label for="Name">Name:</label>
-            <input id="Name" name="name" type="text" placeholder="Name">
+            <label for="Name">Name<sup class="required-field">*</sup>:</label>
+            <input id="Name" name="name" type="text" placeholder="Name" required>
         </p>
-
+        <section>
+            <picture id="avatar">
+                <source srcset="images/avatar.avif">
+                <img src="avatar.avif" width="250" height="250" alt="A generic PFP just to experiment">
+            </picture>
+        </section>
         <p>
             <label for="Age">Age:</label>
             <input id="Age" name="age" type="number" placeholder="Age">
