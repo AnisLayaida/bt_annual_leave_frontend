@@ -7,7 +7,17 @@
 </head>
 <body>
     <h1>Contacts for <strong>Anis!!</strong></h1>
-
+    <section id="contact-success" class="hidden">
+        <h2>Thank you</h2>
+        <p>Your contact submission has been successfully sent.</p>
+        <p>Please expect a reply, if requested, within 2 business days.</p>
+    </section>
+    
+    <section id="contact-failure" class="hidden">
+        <h2>An error occurred</h2>
+        <p>Unfortunately your contact submission could not be processed at this time.</p>
+        <p>Please contact me via. email <a href="mailto:anis.layaida@bt.com">anis.layaida@bt.com</a>, or try this form submission again.</p>
+    </section>
     <form id="contact" method="POST" action="https://webhook.site/edcb7c66-345a-4e75-8915-c5576743e1ee">
         <p>
             <label for="Name">Name<sup class="required-field">*</sup>:</label>
@@ -38,7 +48,6 @@
             <input type="submit" value="Send">
         </p>
     </form>
-
     <script src="contact.js"></script>
 </body>
 </html>

@@ -1,8 +1,8 @@
-window.alert("This is my alert ;)");
+window.alert("This is my alert :)");
 document.addEventListener('DOMContentLoaded', () => {
     const form = document.querySelector('form#contact');
     const statusSuccess = document.getElementById('contact-success');
-    const statusFailure = document.getElementById('contact-failure')
+    const statusFailure = document.getElementById('contact-failure');
 
     form.addEventListener('submit', async (e) => {
         e.preventDefault();
